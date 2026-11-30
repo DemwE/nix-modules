@@ -12,4 +12,5 @@ pkgs:
     ./esp.nix
     ./nasm.nix
     ./php.nix
+    ./r.nix
   ])
