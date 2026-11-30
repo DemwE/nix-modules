@@ -1,14 +1,9 @@
-{ config, pkgs, ... }:
+{ ... }:
 
 {
   services.kmscon = {
-  enable = true;
-  extraOptions = "--term xterm-256color";
-  fonts = [
-    {
-      name = "JetBrainsMono Nerd Font";
-      package = pkgs.nerd-fonts.jetbrains-mono;
-    }
-  ];
-};
+    enable = true;
+    extraOptions = "--term xterm-256color";
+    config.font-name = "JetBrainsMono Nerd Font";
+  };
 }
