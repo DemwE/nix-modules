@@ -27,7 +27,6 @@ let
       pkgs.freetype
       pkgs.libXxf86vm
       pkgs.libGL
-      pkgs.gtk2
       pkgs.gtk3
       pkgs.atk
     ];
@@ -40,6 +39,8 @@ let
       "libavformat.so.*"
       "libavcodec-ffmpeg.so.*"
       "libavformat-ffmpeg.so.*"
+      "libgtk-x11-2.0.so.*"
+      "libgdk-x11-2.0.so.*"
     ];
 
     installPhase = ''

@@ -22,7 +22,6 @@ in
       alsa.enable = true;
       alsa.support32Bit = true;
       pulse.enable = true;
-      jack.enable = true;
     };
 
     services.pipewire.extraConfig = mkIf (cfg.quality == "high") {
