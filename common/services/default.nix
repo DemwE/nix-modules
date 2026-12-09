@@ -20,6 +20,9 @@
     tailscale = {
       enable = lib.mkEnableOption "Enable Tailscale VPN client";
     };
+    netbird = {
+      enable = lib.mkEnableOption "Enable NetBird VPN client";
+    };
     fwupd = {
       enable = lib.mkEnableOption "Enable fwupd for firmware updates";
     };
@@ -73,6 +76,10 @@
 
     (lib.mkIf config.my.services.tailscale.enable {
       services.tailscale.enable = true;
+    })
+
+    (lib.mkIf config.my.services.netbird.enable {
+      services.netbird.enable = true;
     })
 
     (lib.mkIf config.my.services.fwupd.enable {
