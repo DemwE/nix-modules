@@ -14,7 +14,6 @@ pkgs.lib.mergeAttrsList (
     ./utils/cls.nix
     ./other/vintage-story.nix
     ./utils/eartag.nix
-    ./utils/beets.nix
     ./toolchains
     ./ide
     ./liberica
