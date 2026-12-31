@@ -9,7 +9,7 @@ let
 in
 {
   phpstorm = wrap {
-    package = pkgs.unstable.jetbrains.phpstorm;
+    package = pkgs.unstable.phpstorm;
     wrapperArgs = ''
       --run 'export PATH="$HOME/.toolchains/nodejs/bin:$PATH"'
     '';

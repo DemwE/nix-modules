@@ -11,7 +11,7 @@ let
 in
 {
   idea = wrap {
-    package = pkgs.unstable.jetbrains.idea;
+    package = pkgs.unstable.intellij-idea;
     wrapperArgs = ''
       --run 'export PATH="$HOME/.toolchains/nodejs/bin:$PATH"'
     '';

@@ -10,7 +10,7 @@ let
 in
 {
   clion = wrap {
-    package = pkgs.unstable.jetbrains.clion;
+    package = pkgs.unstable.clion;
     wrapperArgs = ''
       --run 'export PATH="$HOME/.toolchains/nodejs/bin:$PATH"'
     '';

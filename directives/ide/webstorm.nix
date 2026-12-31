@@ -9,7 +9,7 @@ let
 in
 {
   webstorm = wrap {
-    package = pkgs.unstable.jetbrains.webstorm;
+    package = pkgs.unstable.webstorm;
     wrapperArgs = ''
       --run 'export PATH="$HOME/.toolchains/nodejs/bin:$PATH"'
     '';
